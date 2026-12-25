@@ -1,111 +1,32 @@
-<div align="center">
+# Anas Rashid
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=2800&pause=900&color=39D9C4&center=true&vCenter=true&multiline=true&repeat=true&width=640&height=100&lines=%24+whoami;%3E+anas+rashid;%24+cat+interests.txt;%3E+cloud+%C2%B7+backend+%C2%B7+automation+%C2%B7+devops" alt="Typing SVG" />
+Software Engineering student at FAST-NUCES Lahore and **AWS Certified Solutions Architect – Associate** (May 2026).
+I work on business automation, AWS and DevOps, backend services and Flutter apps.
 
-<br>
+- **Internship:** Flutter Mobile Development Intern, Meta Cloud Studio, Lahore (June–August 2026).
+- **Freelance:** small, fixed-scope automation work with n8n, Python, Playwright and AWS.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-anas--rashid-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anas-rashid-671a61334/)
-[![Email](https://img.shields.io/badge/Email-anasrashid.dxb%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anasrashid.dxb@gmail.com)
-[![AWS Certified](https://img.shields.io/badge/AWS-Certified_Solutions_Architect-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)](#)
+## What I work with
 
-</div>
+- **Automation:** n8n, Python, Playwright
+- **Cloud and DevOps:** AWS (Lambda, S3, DynamoDB, SNS, IAM, CloudFormation, CDK), Terraform, Docker, GitHub Actions, Linux
+- **Backend and mobile:** Node.js, Python, Flutter; also C++ and Java
 
-<br>
+## Featured projects
 
-```
-$ uptime
-> building since 2024, no planned downtime
+All personal or university projects, not client work.
 
-$ cat philosophy.txt
-> if a system can be automated, it should be.
-> i build backend and cloud systems. not tutorials. not clones.
-> things that solve problems that actually exist.
-```
-
-<br>
-
-### stack
-
-```js
-const stack = {
-  cloud:    ["AWS Lambda", "S3", "DynamoDB", "EC2", "VPC", "IAM", "CloudFront", "CloudWatch", "CloudFormation"],
-  backend:  ["Python", "Flask", "REST APIs", "Shell/Bash"],
-  infra:    ["Linux", "AWS CLI", "Serverless Architecture", "Event-Driven Systems"],
-  learning: ["Docker", "Terraform", "GitHub Actions", "PostgreSQL", "Redis"],
-  also:     ["C++", "Java", "OOP", "Data Structures & Algorithms"],
-};
-
-const cert   = "AWS Certified Solutions Architect – Associate (SAA-C03)";
-const degree = "Software Engineering @ FAST-NUCES Lahore '28";
-```
-
-<div align="center">
-
-![AWS](https://skillicons.dev/icons?i=aws)
-![Python](https://skillicons.dev/icons?i=python)
-![Flask](https://skillicons.dev/icons?i=flask)
-![Linux](https://skillicons.dev/icons?i=linux)
-![Bash](https://skillicons.dev/icons?i=bash)
-![Docker](https://skillicons.dev/icons?i=docker)
-![Terraform](https://skillicons.dev/icons?i=terraform)
-![Git](https://skillicons.dev/icons?i=git)
-![Cpp](https://skillicons.dev/icons?i=cpp)
-![Java](https://skillicons.dev/icons?i=java)
-![PostgreSQL](https://skillicons.dev/icons?i=postgres)
-![JS](https://skillicons.dev/icons?i=js)
-
-</div>
-
-<br>
-
-### pinned work
-
-| project | what it actually does |
+| Project | What it is |
 |---|---|
-| 📦 **[RetailSync](https://github.com/anasrashid369/RetailSync-Automated-Inventory-Intelligence-Platform)** | Serverless inventory platform — Lambda, DynamoDB, S3, CloudFront, IAM |
-| 🔒 **[Bluetooth Attendance](https://github.com/anasrashid369/Bluetooth-MAC-Verified-Attendance-System)** | MAC fingerprinting to kill proxy attendance. no hardware. no app. |
-| 🐧 **[Linux Automation Toolkit](https://github.com/anasrashid369/linux-server-automation-toolkit)** | Scripts for log analysis, backups, server setup, monitoring |
-| 🔐 **[AWS IAM Architecture](https://github.com/anasrashid369/aws-iam-secure-architecture)** | Least-privilege IAM setup for a startup-like environment |
-| ⚡ **[ShipFlow](https://github.com/anasrashid369/shipflow)** | Multi-tenant inventory SaaS, secured with AWS Cognito |
-| 🎬 **[Vibe](https://github.com/anasrashid369/vibe-infra)** | AI movie recommender — serverless BFF + Gemini/Groq/TMDB fallback chain |
+| [n8n-enquiry-intake](https://github.com/anasrashid369/n8n-enquiry-intake) | Local n8n + Postgres demo that validates, de-duplicates, routes and alerts on website enquiries, and retries failed alerts. 11 end-to-end tests. |
+| [RetailSync](https://github.com/anasrashid369/RetailSync-Automated-Inventory-Intelligence-Platform) | AWS serverless pipeline: supplier CSV in S3 → Lambda → DynamoDB → SNS low-stock email, which arrived within 60 seconds in my tests. |
+| [ShipFlow](https://github.com/anasrashid369/shipflow) | Multi-tenant inventory and orders app: Flutter client, Node.js services, PostgreSQL row-level security, Terraform validated locally. Limitations documented. |
+| [PulseOps](https://github.com/anasrashid369/pulseops) | Incident alerting on AWS (CDK, Lambda, DynamoDB) with AI severity triage, push notifications to a Flutter app and timed escalation. |
+| [InstaClean](https://github.com/anasrashid369/instaclean) | Windows desktop app (Python, PySide6) that analyses your own Instagram data export locally. No scraping, no automated actions. |
+| [Vibe](https://github.com/anasrashid369/vibe-bff) | Movie recommender: Flutter client, TypeScript backend with AI-provider fallback, Terraform on LocalStack, CI on every push. |
 
-<br>
+Smaller AWS and Linux practice: [IAM least-privilege setup](https://github.com/anasrashid369/aws-iam-secure-architecture) · [S3 data platform](https://github.com/anasrashid369/secure-automated-s3-data-platform) · [Linux automation scripts](https://github.com/anasrashid369/linux-server-automation-toolkit)
 
-### currently
+## Contact
 
-```
-🐳  containerizing projects with Docker
-🏗️  learning Terraform for infrastructure as code
-🔭  open to internships in Cloud / Backend / DevOps
-📍  Lahore, Pakistan
-```
-
-<br>
-
-### github stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=anasrashid369&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=39D9C4&icon_color=39D9C4&text_color=C9D1D9" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anasrashid369&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=39D9C4&text_color=C9D1D9" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=anasrashid369&theme=tokyonight&hide_border=true&background=0D1117&stroke=39D9C4&ring=39D9C4&fire=FF9900&currStreakLabel=39D9C4" />
-
-</div>
-
-<br>
-
-<!-- 🐍 contribution snake — see SNAKE_SETUP.md to enable this -->
-<div align="center">
-  <img src="https://raw.githubusercontent.com/anasrashid369/anasrashid369/output/github-contribution-grid-snake-dark.svg" alt="contribution snake animation" />
-</div>
-
-<br>
-
-<div align="center">
-
-building things. breaking things. automating the boring parts.
-
-<sub>🌐 <a href="https://anasrashid369.github.io/official-website/">portfolio</a> · 💼 <a href="https://www.linkedin.com/in/anas-rashid-671a61334/">linkedin</a> · ✉️ <a href="mailto:anasrashid.dxb@gmail.com">email</a></sub>
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/anas-rashid-ops/) · Lahore, Pakistan
