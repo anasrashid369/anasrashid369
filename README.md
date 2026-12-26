@@ -18,7 +18,7 @@ All personal or university projects, not client work.
 
 | Project | What it is |
 |---|---|
-| [n8n-enquiry-intake](https://github.com/anasrashid369/n8n-enquiry-intake) | Local n8n + Postgres demo that validates, de-duplicates, routes and alerts on website enquiries, and retries failed alerts. 11 end-to-end tests. |
+| [n8n-enquiry-intake](https://github.com/anasrashid369/n8n-enquiry-intake) | Local n8n + Postgres demo that validates, de-duplicates, routes and alerts on website enquiries, and retries failed alerts. 20 end-to-end tests. |
 | [RetailSync](https://github.com/anasrashid369/RetailSync-Automated-Inventory-Intelligence-Platform) | AWS serverless pipeline: supplier CSV in S3 → Lambda → DynamoDB → SNS low-stock email, which arrived within 60 seconds in my tests. |
 | [ShipFlow](https://github.com/anasrashid369/shipflow) | Multi-tenant inventory and orders app: Flutter client, Node.js services, PostgreSQL row-level security, Terraform validated locally. Limitations documented. |
 | [PulseOps](https://github.com/anasrashid369/pulseops) | Incident alerting on AWS (CDK, Lambda, DynamoDB) with AI severity triage, push notifications to a Flutter app and timed escalation. |
